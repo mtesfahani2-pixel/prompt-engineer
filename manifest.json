@@ -1,0 +1,27 @@
+
+{
+  "short_name": "PromptEng",
+  "name": "Prompt Engineer Command Center",
+  "description": "Professional AI Prompt Engineering Software",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "categories": ["productivity", "utilities"],
+  "shortcuts": [
+    {
+      "name": "New Prompt",
+      "url": "/",
+      "icons": [{ "src": "https://cdn-icons-png.flaticon.com/512/2103/2103633.png", "sizes": "192x192" }]
+    }
+  ]
+}
